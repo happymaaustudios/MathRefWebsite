@@ -10,3 +10,5 @@ The original Panda and Rhino creative concept is presented in summary as a poten
 Expanded global reference sheet: all categories preserved in Publications. Reported historical claims are labeled as such; independently documented awards and education references are linked. The supplied LinkedIn post is included as a link only.
 
 The Publications page includes two original photographs supplied by the studio, shown with captions and explanatory context.
+
+Public-facing archive copy uses a consolidated source and verification note rather than repeating attribution on individual entries.

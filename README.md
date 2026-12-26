@@ -6,3 +6,7 @@ Historical sources: 148Apps award archives linked from About, original App Store
 The Publications page contains selected independent references confirmed from eSchool News, MERLOT, CT4ME and Lesson Planet. The supplied global reference sheet is not packaged; unverified reach, awards and affiliations are not stated as fact.
 
 The original Panda and Rhino creative concept is presented in summary as a potential future direction, not an active product. Detailed strategy documents and original character production assets are deliberately omitted. Character and studio-brand rights are separate from app rights.
+
+Expanded global reference sheet: all categories preserved in Publications. Reported historical claims are labeled as such; independently documented awards and education references are linked. The supplied LinkedIn post is included as a link only.
+
+The Publications page includes two original photographs supplied by the studio, shown with captions and explanatory context.

@@ -1,7 +1,7 @@
 # Math Ref legacy website
 Website-only archive for happymaaustudios/MathRefWebsite. No proprietary application code, app installers, or financial records belong here.
 Publish from main / (root) in Settings > Pages. Keep .nojekyll. No CNAME is included intentionally: test the temporary GitHub Pages address first. Later verify the domain at the organization level, then configure mathref.app in repository Pages settings and update DNS. Do not cancel existing hosting until both sites, email dependencies, backups and HTTPS are verified.
-Historical sources: 148Apps award archives linked from About, original App Store descriptions for feature counts, and the supplied project materials. The 2009 award archive confirms the project existed in 2009; exact launch day is not claimed. The site describes retirement as a transition, without assuming a confirmed removal date.
+Historical sources: 148Apps award archives linked from About, original App Store descriptions for feature counts, and the supplied project materials. Project origins date to 2008 as confirmed by the project owner; the 2009 award archive documents later recognition. No exact App Store launch date is claimed. The site describes retirement as a transition, without assuming a confirmed removal date.
 
 The Publications page contains selected independent references confirmed from eSchool News, MERLOT, CT4ME and Lesson Planet. The supplied global reference sheet is not packaged; unverified reach, awards and affiliations are not stated as fact.
 

@@ -1,5 +1,9 @@
-# Math Ref legacy website
+# Math Ref
 
-Preserving the history of Math Ref and Happy Maau Studios, since 2008.
+Making math and science accessible since 2008.
 
-[mathref.app](https://mathref.app)
+Preserving the history, achievements and legacy of Math Ref by Happy Maau Studios.
+
+Official website: [mathref.app](https://mathref.app/)
+
+The proprietary iOS application source code is not included in this repository.

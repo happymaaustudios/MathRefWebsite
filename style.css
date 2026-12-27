@@ -66,7 +66,7 @@ p{margin-bottom:16px;color:var(--muted)}
 .page-head h1{font-size:clamp(2.5rem,5.5vw,4rem)}
 .edition{position:relative;padding:28px}
 .edition img{position:absolute;right:24px;top:24px;border-radius:18px;width:74px;height:74px}
-.edition:first-child h2,.edition:first-child .price{padding-right:76px}
+.edition h2,.edition .price{padding-right:76px}
 .price{font-size:1.65rem;font-weight:750;letter-spacing:-.045em;color:var(--ink)}
 .price span{font-size:.78rem;font-weight:500;color:var(--muted);letter-spacing:0;display:block}
 ul{padding-left:20px;margin:0 0 24px;color:var(--muted)}
@@ -105,5 +105,8 @@ nav a{padding:7px 12px;font-size:.9rem}
 .footer-inner{align-items:flex-start;flex-direction:column}
 .timeline article{grid-template-columns:72px 1fr;gap:12px}
 }
-@media(max-width:360px){.edition img{position:static;margin-bottom:14px}.edition:first-child h2,.edition:first-child .price{padding-right:0}.actions .button{width:100%}}
+@media(max-width:360px){.edition img{position:static;margin-bottom:14px}.edition h2,.edition .price{padding-right:0}.actions .button{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Original iOS app icons */
+.hero-icon-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:min(282px,100%);align-items:start}.hero-icon-pair figure{margin:0;min-width:0;text-align:center}.hero-icon-pair .hero-icon{width:100%;height:auto;aspect-ratio:1;border-radius:22%;display:block}.hero-icon-pair figcaption{color:#173856;font-size:.82rem;font-weight:700;margin:12px 0 0;white-space:nowrap}

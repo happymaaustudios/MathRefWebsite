@@ -124,3 +124,9 @@ nav a{padding:7px 12px;font-size:.9rem}
 .screenshot-grid figcaption{margin-top:8px;font-size:.8rem;line-height:1.4;font-weight:650;color:var(--muted);text-align:center}
 .ai-cards .card p{margin-bottom:0}
 @media(max-width:340px){.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,1fr));max-width:252px}}
+
+/* Moderately enlarged platform screenshots; override old inline thumbnail caps. */
+.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,152px));max-width:100%}
+.screenshot-grid.tablets{grid-template-columns:minmax(0,280px);max-width:100%}
+.screenshot-grid.phones img{max-width:min(128px,100%) !important;max-height:192px !important}
+.screenshot-grid.tablets img{max-width:min(256px,100%) !important;max-height:192px !important}

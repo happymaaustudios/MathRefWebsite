@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mathref.app/sitemap.xml

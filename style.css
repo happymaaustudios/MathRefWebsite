@@ -110,3 +110,16 @@ nav a{padding:7px 12px;font-size:.9rem}
 
 /* Original iOS app icons */
 .hero-icon-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:min(282px,100%);align-items:start}.hero-icon-pair figure{margin:0;min-width:0;text-align:center}.hero-icon-pair .hero-icon{width:100%;height:auto;aspect-ratio:1;border-radius:22%;display:block}.hero-icon-pair figcaption{color:#173856;font-size:.82rem;font-weight:700;margin:12px 0 0;white-space:nowrap}
+
+/* Historical app screenshots */
+.screenshot-group{margin:28px 0 34px}
+.screenshot-group h3{margin-bottom:14px}
+.screenshot-grid{display:grid;gap:18px;justify-content:start;align-items:start}
+.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,256px))}
+.screenshot-grid.tablets{grid-template-columns:minmax(0,680px)}
+.screenshot-grid figure{margin:0;min-width:0;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}
+.screenshot-grid img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);object-fit:contain}
+.screenshot-grid figcaption{margin-top:10px;font-size:.9rem;line-height:1.4;font-weight:650;color:var(--muted)}
+.ai-cards .card p{margin-bottom:0}
+@media(max-width:480px){.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.screenshot-grid figure{padding:7px;border-radius:12px}.screenshot-grid figcaption{font-size:.78rem}}
+@media(max-width:340px){.screenshot-grid.phones{grid-template-columns:minmax(0,256px)}}

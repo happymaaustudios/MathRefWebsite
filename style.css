@@ -125,8 +125,8 @@ nav a{padding:7px 12px;font-size:.9rem}
 .ai-cards .card p{margin-bottom:0}
 @media(max-width:340px){.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,1fr));max-width:252px}}
 
-/* Moderately enlarged platform screenshots; override old inline thumbnail caps. */
-.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,152px));max-width:100%}
-.screenshot-grid.tablets{grid-template-columns:minmax(0,280px);max-width:100%}
-.screenshot-grid.phones img{max-width:min(128px,100%) !important;max-height:192px !important}
-.screenshot-grid.tablets img{max-width:min(256px,100%) !important;max-height:192px !important}
+/* Readable historical platform screenshots; override old inline thumbnail caps. */
+.screenshot-grid.phones{grid-template-columns:repeat(2,minmax(0,184px));max-width:100%}
+.screenshot-grid.tablets{grid-template-columns:minmax(0,344px);max-width:100%}
+.screenshot-grid.phones img{max-width:min(160px,100%) !important;max-height:240px !important}
+.screenshot-grid.tablets img{max-width:min(320px,100%) !important;max-height:240px !important}

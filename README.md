@@ -1,9 +1,18 @@
-# Math Ref
+# Math Ref (2008–2026)
 
 Making math and science accessible since 2008.
 
-Preserving the history, achievements and legacy of Math Ref by Happy Maau Studios.
+Preserving the history, achievements, original applications and creative vision of Math Ref by Happy Maau Studios.
 
-Official website: [mathref.app](https://mathref.app/)
+**Official legacy website:** https://mathref.app/
 
-The proprietary iOS application source code is not included in this repository.
+## Project resources
+
+- Legacy Android open-source project: https://github.com/coderchrismills/MathRefAndroid
+- Instagram: https://www.instagram.com/happymaau/
+- Facebook: https://www.facebook.com/HappyMaauStudios
+- X: https://x.com/happymaau
+
+The original iOS application source code remains private and proprietary and is not included in this repository. Android open-source licensing applies only to the Android repository.
+
+Happy Maau Studios branding and character intellectual property remain separate from the application assets.

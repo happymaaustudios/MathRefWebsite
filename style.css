@@ -145,5 +145,5 @@ nav a{padding:7px 12px;font-size:.9rem}
 .footer-inner{column-gap:40px}
 .footer-inner>.footer-nav{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px}
 .footer-nav a{white-space:nowrap}
-@media(min-width:900px){.footer-inner>.footer-nav{flex-wrap:nowrap}}
+@media(min-width:900px){.footer-inner>.footer-nav{flex:0 1 66%;flex-wrap:nowrap}}
 @media(max-width:760px){.footer-inner>.footer-nav{flex:auto;width:100%;justify-content:flex-start;gap:12px 18px}}

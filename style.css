@@ -134,7 +134,7 @@ nav a{padding:7px 12px;font-size:.9rem}
 /* Official Happy Maau Studios social links */
 .footer-inner{flex-wrap:wrap}
 .footer-inner>.footer-social{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
-.social-label{font-weight:700;color:var(--muted)}
+.social-label{font-weight:400;color:var(--muted)}
 .social-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px}
 .social-links a{display:inline-flex;align-items:center;font-weight:650;line-height:1.5;padding:4px 0}
 .contact-social{margin-top:24px}
